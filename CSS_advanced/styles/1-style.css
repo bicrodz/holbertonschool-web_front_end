@@ -1,0 +1,4 @@
+/* Task 1: smooth scrolling when scrolling is triggered on the html element */
+html {
+  scroll-behavior: smooth;
+}
