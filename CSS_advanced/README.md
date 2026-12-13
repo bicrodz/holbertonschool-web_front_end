@@ -6,3 +6,4 @@ Techium homepage styled with advanced CSS.
 - `styles/1-style.css`: smooth scrolling on the html element.
 - `styles/2-style.css`: foreground colors and the visually-hidden class.
 - `styles/3-style.css`: CSS custom properties for the color palette.
+- `styles/4-style.css`: font-family custom properties for body and headings.
