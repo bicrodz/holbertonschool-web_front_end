@@ -3,3 +3,4 @@
 - `1-index.html`: page structure with empty head and body sections.
 - `2-index.html`: head with meta charset, viewport, title, description and favicons.
 - `3-index.html`: simple page layout with header, main and footer.
+- `article.html`: article page with an aside inside main.
