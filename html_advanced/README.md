@@ -20,3 +20,4 @@
 - `18-index.html`: logo span wrapped in a link to the root, inside a div.
 - `about.html`, `latest_news.html`, `contact.html`: new pages copied from 18-index.html with their own titles.
 - `20-index.html`: navigation links in the nav.
+- `21-index.html`: social media links in the footer.
