@@ -29,3 +29,4 @@
 - `27-index.html`: horizontal rule and copyright paragraph in the footer.
 - `28-styleguide.html`: styleguide with a horizontal rule example.
 - `29-index.html`: client quotes as blockquotes in the testimonials.
+- `30-styleguide.html`: styleguide with inline quote and blockquote examples.
