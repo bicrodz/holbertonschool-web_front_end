@@ -19,3 +19,4 @@ Techium homepage styled with advanced CSS.
 - `styles/14-style.css`: normalize.css reset plus the project styles.
 - `styles/15-style.css`: universal box-sizing rule.
 - `styles/16-style.css`: centered 960px container.
+- `styles/17-style.css`: padding for sections and footer.
