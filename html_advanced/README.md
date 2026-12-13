@@ -13,3 +13,4 @@
 - `11-styleguide.html`: styleguide page with all heading levels.
 - `12-index.html`: paragraphs added across all sections.
 - `13-styleguide.html`: styleguide with a paragraph section.
+- `14-index.html`: span with the brand name before the nav.
