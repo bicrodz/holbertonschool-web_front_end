@@ -37,3 +37,4 @@
 - `35-index.html`: image logo in the header and footer.
 - `36-index.html`: images added to works, about us, latest news and testimonials.
 - `index.html`: final page with SVG social icons in the footer.
+- `38-styleguide.html`: styleguide with a video player example.
