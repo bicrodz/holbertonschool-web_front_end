@@ -26,3 +26,4 @@
 - `24-index.html`: nav and footer links organized in unordered lists.
 - `25-index.html`: secondary footer menu with legal links.
 - `26-styleguide.html`: styleguide with unordered, ordered and definition list examples.
+- `27-index.html`: horizontal rule and copyright paragraph in the footer.
