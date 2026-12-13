@@ -34,3 +34,4 @@
 - `32-styleguide.html`: styleguide typography section with address, code block and highlighted text.
 - `33-styleguide.html`: styleguide with a table example.
 - `34-styleguide.html`: styleguide with details and summary examples.
+- `35-index.html`: image logo in the header and footer.
