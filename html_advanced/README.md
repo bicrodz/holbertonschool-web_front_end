@@ -14,3 +14,4 @@
 - `12-index.html`: paragraphs added across all sections.
 - `13-styleguide.html`: styleguide with a paragraph section.
 - `14-index.html`: span with the brand name before the nav.
+- `15-index.html`: div wrappers inside header, sections and footer.
