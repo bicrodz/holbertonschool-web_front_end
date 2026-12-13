@@ -22,3 +22,4 @@ Techium homepage styled with advanced CSS.
 - `styles/17-style.css`: padding for sections and footer.
 - `styles/18-style.css`: navbar menu, nav, nav-item and nav-link styles.
 - `styles/19-style.css`: grid columns, tagline margin and footer styles.
+- `styles/20-style.css`: clearfix for the grid rows.
