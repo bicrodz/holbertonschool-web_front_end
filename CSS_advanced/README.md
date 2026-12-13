@@ -32,3 +32,4 @@ Techium homepage styled with advanced CSS.
 - `styles/27-style.css`: section hero with background size, title margin and inner padding.
 - `styles/28-style.css`: header and logo positioning using custom properties.
 - `styles/29-style.css`: nav link hover effect using before pseudo-elements.
+- `styles/30-style.css`: work cards with image cover and hover overlay.
