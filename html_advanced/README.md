@@ -35,3 +35,4 @@
 - `33-styleguide.html`: styleguide with a table example.
 - `34-styleguide.html`: styleguide with details and summary examples.
 - `35-index.html`: image logo in the header and footer.
+- `36-index.html`: images added to works, about us, latest news and testimonials.
