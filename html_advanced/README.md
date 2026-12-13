@@ -21,3 +21,4 @@
 - `about.html`, `latest_news.html`, `contact.html`: new pages copied from 18-index.html with their own titles.
 - `20-index.html`: navigation links in the nav.
 - `21-index.html`: social media links in the footer.
+- `22-index.html`: button-style links in the hero, about and contact sections.
