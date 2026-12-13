@@ -5,3 +5,4 @@
 - `3-index.html`: simple page layout with header, main and footer.
 - `article.html`: article page with an aside inside main.
 - `5-index.html`: main content divided into seven sections.
+- `6-index.html`: work, news and testimonial articles inside their sections.
