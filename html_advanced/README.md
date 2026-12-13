@@ -12,3 +12,4 @@
 - `10-index.html`: level 3 headings in services, works, about and latest news.
 - `11-styleguide.html`: styleguide page with all heading levels.
 - `12-index.html`: paragraphs added across all sections.
+- `13-styleguide.html`: styleguide with a paragraph section.
