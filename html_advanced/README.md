@@ -18,3 +18,4 @@
 - `16-index.html`: sections structured with header and div siblings.
 - `17-index.html`: comments marking header, main, footer and each section.
 - `18-index.html`: logo span wrapped in a link to the root, inside a div.
+- `about.html`, `latest_news.html`, `contact.html`: new pages copied from 18-index.html with their own titles.
