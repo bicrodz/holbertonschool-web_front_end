@@ -30,3 +30,4 @@ Techium homepage styled with advanced CSS.
 - `styles/25-style.css`: bordered button with hover state and dark variant.
 - `styles/26-style.css`: testimonial card with rounded avatar and styled cite.
 - `styles/27-style.css`: section hero with background size, title margin and inner padding.
+- `styles/28-style.css`: header and logo positioning using custom properties.
