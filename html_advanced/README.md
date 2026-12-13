@@ -9,3 +9,4 @@
 - `7-index.html`: empty nav inside the header.
 - `8-index.html`: level 1 heading at the top of main.
 - `9-index.html`: level 2 headings in each section.
+- `10-index.html`: level 3 headings in services, works, about and latest news.
