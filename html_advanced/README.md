@@ -22,3 +22,4 @@
 - `20-index.html`: navigation links in the nav.
 - `21-index.html`: social media links in the footer.
 - `22-index.html`: button-style links in the hero, about and contact sections.
+- `23-index.html`: links around the level 3 headings in services, works and latest news.
