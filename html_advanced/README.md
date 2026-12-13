@@ -33,3 +33,4 @@
 - `31-index.html`: footer address and author names in the latest news articles.
 - `32-styleguide.html`: styleguide typography section with address, code block and highlighted text.
 - `33-styleguide.html`: styleguide with a table example.
+- `34-styleguide.html`: styleguide with details and summary examples.
