@@ -13,3 +13,4 @@ Techium homepage styled with advanced CSS.
 - `styles/8-style.css`: line-height custom properties and base line height.
 - `styles/9-style.css`: anchors without text decoration.
 - `styles/10-style.css`: centered section headers.
+- `styles/11-style.css`: uppercase bold tagline with the title font.
