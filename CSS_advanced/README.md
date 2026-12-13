@@ -33,3 +33,4 @@ Techium homepage styled with advanced CSS.
 - `styles/28-style.css`: header and logo positioning using custom properties.
 - `styles/29-style.css`: nav link hover effect using before pseudo-elements.
 - `styles/30-style.css`: work cards with image cover and hover overlay.
+- `styles/31-style.css`: quote decoration on testimonial cards.
