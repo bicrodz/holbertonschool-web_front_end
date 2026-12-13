@@ -8,3 +8,4 @@
 - `6-index.html`: work, news and testimonial articles inside their sections.
 - `7-index.html`: empty nav inside the header.
 - `8-index.html`: level 1 heading at the top of main.
+- `9-index.html`: level 2 headings in each section.
