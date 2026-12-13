@@ -30,3 +30,4 @@
 - `28-styleguide.html`: styleguide with a horizontal rule example.
 - `29-index.html`: client quotes as blockquotes in the testimonials.
 - `30-styleguide.html`: styleguide with inline quote and blockquote examples.
+- `31-index.html`: footer address and author names in the latest news articles.
