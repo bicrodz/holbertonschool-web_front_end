@@ -17,3 +17,4 @@
 - `15-index.html`: div wrappers inside header, sections and footer.
 - `16-index.html`: sections structured with header and div siblings.
 - `17-index.html`: comments marking header, main, footer and each section.
+- `18-index.html`: logo span wrapped in a link to the root, inside a div.
