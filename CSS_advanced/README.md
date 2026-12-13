@@ -11,3 +11,4 @@ Techium homepage styled with advanced CSS.
 - `styles/6-style.css`: font-weight custom properties for body and headings.
 - `styles/7-style.css`: Open Sans and Raleway added as first choice fonts.
 - `styles/8-style.css`: line-height custom properties and base line height.
+- `styles/9-style.css`: anchors without text decoration.
