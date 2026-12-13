@@ -32,3 +32,4 @@
 - `30-styleguide.html`: styleguide with inline quote and blockquote examples.
 - `31-index.html`: footer address and author names in the latest news articles.
 - `32-styleguide.html`: styleguide typography section with address, code block and highlighted text.
+- `33-styleguide.html`: styleguide with a table example.
