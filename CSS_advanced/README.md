@@ -27,3 +27,4 @@ Techium homepage styled with advanced CSS.
 - `styles/22-style.css`: dark theme for sections.
 - `styles/23-style.css`: dark theme fixes for the footer address and social icons.
 - `styles/24-style.css`: background and hover state for the services cards.
+- `styles/25-style.css`: bordered button with hover state and dark variant.
