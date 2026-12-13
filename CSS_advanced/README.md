@@ -24,3 +24,4 @@ Techium homepage styled with advanced CSS.
 - `styles/19-style.css`: grid columns, tagline margin and footer styles.
 - `styles/20-style.css`: clearfix for the grid rows.
 - `styles/21-style.css`: shared float and padding for the col- classes.
+- `styles/22-style.css`: dark theme for sections.
