@@ -6,3 +6,4 @@
 - `article.html`: article page with an aside inside main.
 - `5-index.html`: main content divided into seven sections.
 - `6-index.html`: work, news and testimonial articles inside their sections.
+- `7-index.html`: empty nav inside the header.
