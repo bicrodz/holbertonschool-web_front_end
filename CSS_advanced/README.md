@@ -15,3 +15,4 @@ Techium homepage styled with advanced CSS.
 - `styles/10-style.css`: centered section headers.
 - `styles/11-style.css`: uppercase bold tagline with the title font.
 - `styles/12-style.css`: section title styles with custom properties.
+- `styles/13-style.css`: pseudo-classes for links.
